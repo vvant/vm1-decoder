@@ -113,4 +113,4 @@ Claude, by Anthropic, reverse-engineered the format and wrote the decoder in 202
 
 ## License
 
-MIT. See `LICENSE`.
+Public domain (The Unlicense). See `LICENSE`.
